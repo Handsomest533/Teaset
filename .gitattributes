@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.xlsx binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.webp binary
+/整理好的傀儡.html binary

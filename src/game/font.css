@@ -1,0 +1,71 @@
+/* CardmonyOS typography, shared by the player and the test editor. */
+.liveCard {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+.liveCard.dep-half {
+  opacity: 1;
+  filter: brightness(1.03);
+}
+.liveCard.spent {
+  filter: grayscale(1) brightness(0.48);
+}
+
+/* Hearthstone-style hover preview + keyword tooltip panel */
+.cardPreview {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  pointer-events: none;
+}
+.cardPreview.fromRight {
+  flex-direction: row-reverse;
+}
+.previewCard {
+  flex: none;
+}
+.kwPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 220px;
+  flex: none;
+  pointer-events: none;
+  padding-top: 14px;
+}
+.kwItem {
+  background: linear-gradient(180deg, #32241cf5, #1e1512f7);
+  border: 1.5px solid #c99c52;
+  border-radius: 10px;
+  padding: 9px 12px 10px;
+  box-shadow:
+    inset 0 0 0 1px #f7df9d33,
+    0 6px 16px #0b0605cc;
+  text-align: left;
+}
+.kwName {
+  font-family: 'AR LisuGB Medium', 'LiSu', 'STLiti', 'STKaiti', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffe299;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  margin-bottom: 4px;
+  text-shadow: 0 1px 2px #000;
+}
+.kwDesc {
+  font-family: 'BlizzardGlobal', 'AR LisuGB Medium', 'LiSu', 'STLiti', 'STKaiti', serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #f3eadb;
+  line-height: 1.48;
+  text-shadow: 0 1px 1px #000c;
+}
+.editorHoverPreview .previewCard {
+  width: 220px;
+}
+.editorHoverPreview .kwPanel {
+  width: 215px;
+}

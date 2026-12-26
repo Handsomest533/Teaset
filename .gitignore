@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+~$*
+.tmp/
+*.tsbuildinfo
+outputs/
+/data/CardmonyOS.zip
+/organized-puppet-ui-handoff-bundle/

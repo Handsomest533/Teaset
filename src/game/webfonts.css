@@ -1,0 +1,29 @@
+@font-face {
+  font-family: 'AR LisuGB Medium';
+  font-display: swap;
+  src:
+    url('https://cdn.jsdelivr.net/gh/Wolceorght/CardmonyOS@main/src/assets/font/ARLisuGB-Medium.woff2')
+      format('woff2'),
+    url('https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/font/ARLisuGB-Medium.woff2')
+      format('woff2');
+}
+@font-face {
+  font-family: 'BlizzardGlobal';
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url('https://cdn.jsdelivr.net/gh/Wolceorght/CardmonyOS@main/src/assets/font/BlizzardGlobal.woff2')
+      format('woff2'),
+    url('https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/font/BlizzardGlobal.woff2')
+      format('woff2');
+}
+@font-face {
+  font-family: 'BlizzardGlobal';
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url('https://cdn.jsdelivr.net/gh/Wolceorght/CardmonyOS@main/src/assets/font/BlizzardGlobalBoldBlur-Regular.woff2')
+      format('woff2'),
+    url('https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/font/BlizzardGlobalBoldBlur-Regular.woff2')
+      format('woff2');
+}

@@ -1,0 +1,127 @@
+{
+  "source_repository": "https://github.com/Wolceorght/CardmonyOS",
+  "license": "MIT",
+  "fonts": [
+    {
+      "file": "font/ARLisuGB-Medium.woff2",
+      "bytes": 1860292,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/font/ARLisuGB-Medium.woff2"
+    },
+    {
+      "file": "font/BlizzardGlobal.woff2",
+      "bytes": 2747580,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/font/BlizzardGlobal.woff2"
+    },
+    {
+      "file": "font/BlizzardGlobalBoldBlur-Regular.woff2",
+      "bytes": 5220572,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/font/BlizzardGlobalBoldBlur-Regular.woff2"
+    }
+  ],
+  "img": [
+    {
+      "file": "img/minion-neutral.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 277524,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-neutral.png"
+    },
+    {
+      "file": "img/minion-dragon.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 68203,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-dragon.png"
+    },
+    {
+      "file": "img/minion-text.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 90050,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-text.png"
+    },
+    {
+      "file": "img/minion-race.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 23308,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-race.png"
+    },
+    {
+      "file": "img/minion-ra-base.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 11285,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-ra-base.png"
+    },
+    {
+      "file": "img/minion-ra-common.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 8562,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-ra-common.png"
+    },
+    {
+      "file": "img/minion-ra-rare.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 8326,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-ra-rare.png"
+    },
+    {
+      "file": "img/minion-ra-epic.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 8435,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-ra-epic.png"
+    },
+    {
+      "file": "img/minion-ra-legendary.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 8314,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-ra-legendary.png"
+    },
+    {
+      "file": "img/minion-name.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 48751,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-name.png"
+    },
+    {
+      "file": "img/cost.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 26381,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/cost.png"
+    },
+    {
+      "file": "img/minion-atk.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 31848,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-atk.png"
+    },
+    {
+      "file": "img/minion-hp.png",
+      "width": 540,
+      "height": 670,
+      "mode": "RGBA",
+      "bytes": 22949,
+      "source": "https://raw.githubusercontent.com/Wolceorght/CardmonyOS/main/src/assets/img/minion-hp.png"
+    }
+  ]
+}

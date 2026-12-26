@@ -1,0 +1,694 @@
+[
+  {
+    "cardId": "P01",
+    "name": "松针狐",
+    "attack": 3,
+    "health": 1,
+    "tribe": "BEAST",
+    "keywords": [],
+    "effects": [],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      1,
+      2
+    ],
+    "inPool": true,
+    "cost": 1,
+    "art": "puppets/P01.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P02",
+    "name": "发条雀",
+    "attack": 2,
+    "health": 2,
+    "tribe": "MECH",
+    "keywords": [],
+    "effects": [],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      1,
+      2
+    ],
+    "inPool": true,
+    "cost": 1,
+    "art": "puppets/P02.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P03",
+    "name": "烛芯灵",
+    "attack": 1,
+    "health": 1,
+    "tribe": "ELEMENTAL",
+    "keywords": [
+      "复生"
+    ],
+    "effects": [],
+    "rarity": "稀有",
+    "weight": 60,
+    "rounds": [
+      1,
+      2,
+      3
+    ],
+    "inPool": true,
+    "cost": 1,
+    "art": "puppets/P03.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P04",
+    "name": "铜铃幼兽",
+    "attack": 1,
+    "health": 3,
+    "tribe": "BEAST",
+    "keywords": [
+      "圣盾"
+    ],
+    "effects": [],
+    "rarity": "史诗",
+    "weight": 30,
+    "rounds": [
+      1,
+      2
+    ],
+    "inPool": true,
+    "cost": 1,
+    "art": "puppets/P04.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P05",
+    "name": "藏火罐",
+    "attack": 3,
+    "health": 2,
+    "tribe": "MECH",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "SELF_DEATH",
+        "actions": [
+          {
+            "op": "SUMMON",
+            "cardId": "P02"
+          }
+        ]
+      }
+    ],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      2,
+      3,
+      4
+    ],
+    "inPool": true,
+    "cost": 2,
+    "art": "puppets/P05.png",
+    "description": "亡语：召唤一只发条雀。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P06",
+    "name": "绣针蜂",
+    "attack": 2,
+    "health": 3,
+    "tribe": "BEAST",
+    "keywords": [
+      "烈毒"
+    ],
+    "effects": [],
+    "rarity": "稀有",
+    "weight": 60,
+    "rounds": [
+      3,
+      4
+    ],
+    "inPool": true,
+    "cost": 3,
+    "art": "puppets/P06.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P07",
+    "name": "苔甲卫士",
+    "attack": 3,
+    "health": 5,
+    "tribe": "MECH",
+    "keywords": [
+      "坚韧"
+    ],
+    "effects": [],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      3,
+      4,
+      5
+    ],
+    "inPool": true,
+    "cost": 3,
+    "art": "puppets/P07.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P08",
+    "name": "雾尾猫",
+    "attack": 3,
+    "health": 3,
+    "tribe": "BEAST",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "BATTLECRY",
+        "when": {
+          "target": "PREVIOUS_IN_ORDER",
+          "op": "HAS_TRIBE",
+          "value": "BEAST"
+        },
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 3,
+            "health": 3,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "稀有",
+    "weight": 60,
+    "rounds": [
+      3,
+      4,
+      5
+    ],
+    "inPool": true,
+    "cost": 3,
+    "art": "puppets/P08.png",
+    "description": "战吼：上一个傀儡为野兽时，获得 +3/+3。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P09",
+    "name": "熔芯灯",
+    "attack": 4,
+    "health": 4,
+    "tribe": "ELEMENTAL",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "FRENZY",
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 4,
+            "health": 2,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "史诗",
+    "weight": 30,
+    "rounds": [
+      3,
+      4,
+      5
+    ],
+    "inPool": true,
+    "cost": 3,
+    "art": "puppets/P09.png",
+    "description": "暴怒：获得 +4/+2。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P10",
+    "name": "折刃螳螂",
+    "attack": 5,
+    "health": 4,
+    "tribe": "BEAST",
+    "keywords": [
+      "渗透"
+    ],
+    "effects": [],
+    "rarity": "稀有",
+    "weight": 60,
+    "rounds": [
+      5,
+      6,
+      7
+    ],
+    "inPool": true,
+    "cost": 5,
+    "art": "puppets/P10.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P11",
+    "name": "青铜哨兵",
+    "attack": 5,
+    "health": 5,
+    "tribe": "MECH",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "HONORABLE_KILL",
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 6,
+            "health": 6,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      5,
+      6
+    ],
+    "inPool": true,
+    "cost": 5,
+    "art": "puppets/P11.png",
+    "description": "荣誉消灭：获得 +6/+6。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P12",
+    "name": "缚魂灯",
+    "attack": 3,
+    "health": 3,
+    "tribe": "UNDEAD",
+    "keywords": [
+      "复生"
+    ],
+    "effects": [
+      {
+        "kind": "aura",
+        "zone": "BOARD",
+        "target": "ADJACENT_ALLIES",
+        "grant": {
+          "keyword": "POISONOUS"
+        }
+      }
+    ],
+    "rarity": "史诗",
+    "weight": 30,
+    "rounds": [
+      5,
+      6
+    ],
+    "inPool": true,
+    "cost": 5,
+    "art": "puppets/P12.png",
+    "description": "相邻随从拥有剧毒。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P13",
+    "name": "游火精怪",
+    "attack": 4,
+    "health": 5,
+    "tribe": "ELEMENTAL",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "BATTLECRY",
+        "actions": [
+          {
+            "op": "DAMAGE",
+            "target": "ALL_ENEMIES",
+            "amount": 2
+          }
+        ]
+      }
+    ],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      5,
+      6
+    ],
+    "inPool": true,
+    "cost": 5,
+    "art": "puppets/P13.png",
+    "description": "战吼：对全部敌人造成2点伤害。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P14",
+    "name": "霜牙蛛",
+    "attack": 2,
+    "health": 4,
+    "tribe": "BEAST",
+    "keywords": [
+      "剧毒",
+      "渗透"
+    ],
+    "effects": [],
+    "rarity": "传说",
+    "weight": 10,
+    "rounds": [
+      5,
+      6,
+      7
+    ],
+    "inPool": true,
+    "cost": 5,
+    "art": "puppets/P14.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P15",
+    "name": "鸣雷齿轮",
+    "attack": 6,
+    "health": 5,
+    "tribe": "MECH",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "OVERKILL",
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 3,
+            "health": 5,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      6,
+      7,
+      8
+    ],
+    "inPool": true,
+    "cost": 6,
+    "art": "puppets/P15.png",
+    "description": "超杀：获得 +3/+5。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P16",
+    "name": "银鬃狼",
+    "attack": 7,
+    "health": 6,
+    "tribe": "BEAST",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "FRENZY",
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 4,
+            "health": 2,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "普通",
+    "weight": 100,
+    "rounds": [
+      7,
+      8
+    ],
+    "inPool": true,
+    "cost": 7,
+    "art": "puppets/P16.png",
+    "description": "暴怒：获得 +4/+2。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P17",
+    "name": "镜翼枭",
+    "attack": 5,
+    "health": 5,
+    "tribe": "BEAST",
+    "keywords": [
+      "复生"
+    ],
+    "effects": [],
+    "rarity": "稀有",
+    "weight": 60,
+    "rounds": [
+      7,
+      8
+    ],
+    "inPool": true,
+    "cost": 7,
+    "art": "puppets/P17.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P18",
+    "name": "金甲守门人",
+    "attack": 5,
+    "health": 7,
+    "tribe": "MECH",
+    "keywords": [
+      "坚韧"
+    ],
+    "effects": [],
+    "rarity": "稀有",
+    "weight": 60,
+    "rounds": [
+      7,
+      8
+    ],
+    "inPool": true,
+    "cost": 7,
+    "art": "puppets/P18.png",
+    "description": "",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P19",
+    "name": "天穹鲸",
+    "attack": 6,
+    "health": 7,
+    "tribe": "BEAST",
+    "keywords": [
+      "剧毒",
+      "渗透"
+    ],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "BATTLECRY",
+        "when": {
+          "target": "PREVIOUS_IN_ORDER",
+          "op": "HAS_TRIBE",
+          "value": "BEAST"
+        },
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 0,
+            "health": 2600,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "传说",
+    "weight": 10,
+    "rounds": [
+      9
+    ],
+    "inPool": true,
+    "cost": 9,
+    "art": "puppets/P19.png",
+    "description": "战吼：上一个傀儡为野兽时，获得 +2600 生命值。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P20",
+    "name": "赤月兽王",
+    "attack": 8,
+    "health": 8,
+    "tribe": "BEAST",
+    "keywords": [],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "BATTLECRY",
+        "when": {
+          "target": "PREVIOUS_IN_ORDER",
+          "op": "HAS_TRIBE",
+          "value": "BEAST"
+        },
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 100,
+            "health": 200,
+            "duration": "BATTLE"
+          }
+        ]
+      },
+      {
+        "kind": "trigger",
+        "on": "OVERKILL",
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 0,
+            "health": 200,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "史诗",
+    "weight": 30,
+    "rounds": [
+      9
+    ],
+    "inPool": true,
+    "cost": 9,
+    "art": "puppets/P20.png",
+    "description": "战吼：前一个是野兽时，获得 +100/+200。超杀：获得200生命值。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P21",
+    "name": "百炼战甲",
+    "attack": 7,
+    "health": 8,
+    "tribe": "MECH",
+    "keywords": [
+      "坚韧"
+    ],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "BATTLECRY",
+        "when": {
+          "target": "PREVIOUS_IN_ORDER",
+          "op": "HAS_TRIBE",
+          "value": "MECH"
+        },
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 100,
+            "health": 160,
+            "duration": "BATTLE"
+          }
+        ]
+      },
+      {
+        "kind": "trigger",
+        "on": "OVERKILL",
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 0,
+            "health": 150,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "史诗",
+    "weight": 30,
+    "rounds": [
+      9
+    ],
+    "inPool": true,
+    "cost": 9,
+    "art": "puppets/P21.png",
+    "description": "战吼：前一个是机械时，获得 +100/+160。超杀：获得150生命值。",
+    "sourceCardId": ""
+  },
+  {
+    "cardId": "P22",
+    "name": "穿星机弩",
+    "attack": 7,
+    "health": 6,
+    "tribe": "MECH",
+    "keywords": [
+      "渗透"
+    ],
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "BATTLECRY",
+        "when": {
+          "target": "PREVIOUS_IN_ORDER",
+          "op": "HAS_TRIBE",
+          "value": "MECH"
+        },
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 100,
+            "health": 210,
+            "duration": "BATTLE"
+          }
+        ]
+      },
+      {
+        "kind": "trigger",
+        "on": "OVERKILL",
+        "actions": [
+          {
+            "op": "ADD_STATS",
+            "target": "SELF",
+            "attack": 0,
+            "health": 200,
+            "duration": "BATTLE"
+          }
+        ]
+      }
+    ],
+    "rarity": "传说",
+    "weight": 10,
+    "rounds": [
+      9
+    ],
+    "inPool": true,
+    "cost": 9,
+    "art": "puppets/P22.png",
+    "description": "战吼：前一个是机械时，获得 +100/+210。超杀：获得200生命值。",
+    "sourceCardId": ""
+  }
+]
